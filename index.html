@@ -1,18 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hammad Ali's portfolio</title>
-  </head>
-  <body>
-    <ul>
-      <li>
-        <a href="/web-technologies-fa20-bcs-087"
-          >Web Technologies Course labwork</a
-        >
-      </li>
-    </ul>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammad Ali</title>
+<meta name="description" content="Hammad Ali: computer science graduate and software engineer interested in multimodal video understanding.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1a1a1a,#e6e6e6);--soft:light-dark(#5c5c5c,#a6a6a6);--rule:light-dark(#d9d9d9,#383838);--link:light-dark(#0b4fa8,#8ab8f5)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Charter,"Bitstream Charter",Georgia,Cambria,serif}
+main{max-width:740px;margin:0 auto;padding:56px 24px 40px}
+h1{font-size:36px;line-height:1.1;margin:0 0 6px}
+h2{font-size:22px;line-height:1.25;margin:44px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:17px;line-height:1.4;margin:0}
+p{margin:0 0 14px}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.soft{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0 0 26px}
+article{margin-bottom:26px}
+article p{margin:4px 0 0}
+.year{display:grid;grid-template-columns:72px minmax(0,1fr);padding:4px 0 14px}
+.year h3{font-size:19px;line-height:1.43}
+dl{margin:0;display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px 12px}
+dt{color:var(--soft)}
+dd{margin:0}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:8px}
+footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--rule);font-size:15px}
+@media(max-width:560px){main{padding-top:36px}.year{display:block}.year h3{margin-bottom:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Hammad Ali</h1>
+<p class="soft">Software Engineer at Arbisoft, Lahore, Pakistan</p>
+<p class="links">
+<span>hammad.a22002 [at] gmail.com</span>
+<a href="https://github.com/hammad-ali1">GitHub</a>
+<a href="https://www.linkedin.com/in/dev-hammad-ali/">LinkedIn</a>
+</p>
+</header>
+
+<p>I am interested in <strong>multimodal video understanding</strong>, and I am applying to graduate schools to pursue research in this area.</p>
+<p>My work so far has been on detecting anomalies in surveillance video. I started with a supervised video classifier running on an edge device, and later worked with VadCLIP, which uses a vision-language model to find anomalies from weak, video-level labels.</p>
+<p>I hold a BS in Computer Science from COMSATS University Islamabad, Lahore Campus, where I graduated first in my campus class. At Arbisoft I build large-scale data extraction pipelines in Python.</p>
+
+<h2>Timeline</h2>
+<section class="year"><h3>2025</h3><dl>
+<dt>Dec</dt><dd>Completed my elected one-year term on the COMSATS Alumni Association board.</dd>
+<dt>Sep</dt><dd>Wrapped up my <a href="https://github.com/hammad-ali1/VAD_CLIP_Mamba">VadCLIP experiments</a> with a Mamba-based CLIP encoder.</dd>
+<dt>Jun</dt><dd>Started reproducing VadCLIP for weakly supervised video anomaly detection.</dd>
+</dl></section>
+<section class="year"><h3>2024</h3><dl>
+<dt>Dec</dt><dd>Elected to the COMSATS Alumni Association board.</dd>
+<dt>Jul</dt><dd>Completed my BS in Computer Science with a CGPA of 3.82/4.0.</dd>
+<dt>Jul</dt><dd>Joined Arbisoft as a Software Engineer.</dd>
+<dt>May</dt><dd>Completed <a href="https://sites.google.com/view/mpvir/video-analytics/sentinel">Sentinel</a>, my final year project on real-time video anomaly detection.</dd>
+<dt>Feb</dt><dd>Joined Lahore University of Management Sciences as a Research Assistant in a web development role, until May.</dd>
+<dt>Jan</dt><dd>Ranked <a href="https://www.linkedin.com/posts/dev-hammad-ali_centralizedtest-hec-comsats-activity-7156377102525607936-nVFM">1st of 9,241 students</a> from 190 universities in Pakistan’s nationwide HEC computer science test.</dd>
+</dl></section>
+<section class="year"><h3>2023</h3><dl>
+<dt>Aug</dt><dd>Started Sentinel, leading a team of three.</dd>
+<dt>Jan</dt><dd>Finished my term as Web Development Lead of the Google Developers Student Club.</dd>
+</dl></section>
+<section class="year"><h3>2022</h3><dl>
+<dt>May</dt><dd>Became Web Development Lead of the Google Developers Student Club, running workshops and campus hackathons.</dd>
+</dl></section>
+<section class="year"><h3>2020</h3><dl>
+<dt>Sep</dt><dd>Began my BS in Computer Science at COMSATS University Islamabad, Lahore Campus.</dd>
+</dl></section>
+
+<h2>Research projects</h2>
+<article>
+<h3>Video Anomaly Detection with CLIP</h3>
+<p class="soft">Jun 2025 – Sep 2025</p>
+<p>Reproduced <a href="https://arxiv.org/abs/2308.11681">VadCLIP</a> in PyTorch on UCF-Crime and ran hyperparameter and training-configuration experiments. Also experimented with replacing the default CLIP encoder with a Mamba-based variant.</p>
+<p><a href="https://github.com/hammad-ali1/VAD_CLIP_Mamba">Code</a></p>
+</article>
+<article>
+<h3>Sentinel: Smart Surveillance System with Automated Anomaly Detection</h3>
+<p class="soft">Aug 2023 – May 2024. With Muhammad Omar Sarfraz and Muhammad Ibrahim, supervised by Dr. Usama Ijaz Bajwa</p>
+<p>Fine-tuned MoViNet on UCF-Crime with frame-level labels, reaching an AUC of 89%. Optimized inference on a Jetson Nano to handle up to 6 low-resolution streams in parallel, with live alerts and video sent to a mobile app.</p>
+<p><a href="https://sites.google.com/view/mpvir/video-analytics/sentinel">Project page</a> &nbsp; <a href="https://github.com/Sentinel-FYP">Code</a></p>
+</article>
+
+<h2>Honors</h2>
+<ul>
+<li>Campus Gold Medal: ranked 1st among Computer Science graduates at COMSATS Lahore Campus.</li>
+<li>Institute Silver Medal: ranked 2nd among Computer Science graduates across all 7 COMSATS campuses.</li>
+<li>1st place nationwide in the HEC Centralized IT Test.</li>
+<li>1st place in the COMSATS final year project poster competition, for undergraduates.</li>
+</ul>
+
+<footer class="soft">Last updated December 2026</footer>
+</main>
+</body>
 </html>
